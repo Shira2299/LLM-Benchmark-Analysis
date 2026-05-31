@@ -1,5 +1,7 @@
 # LLM Benchmark Analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shira2299/LLM-Benchmark-Analysis/blob/main/analysis.ipynb)
+
 A data analysis project that explores and compares Large Language Model (LLM) performance across multiple benchmarks, providers, and pricing tiers.
 
 ## Overview
